@@ -1,5 +1,5 @@
 bedrock-agentcore==1.23.0
-strands-agents==1.55.1
+strands-agents==1.70.0
 strands-agents-tools==0.8.8
 boto3==1.43.94
 mcp==2.1.1
