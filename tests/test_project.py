@@ -68,7 +68,7 @@ class ProjectChecks(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertTrue((ROOT / name).is_file())
 
-        def test_mit_license(self):
+    def test_mit_license(self):
         license_text = (ROOT / "LICENSE").read_text(encoding="utf-8")
 
         self.assertIn("MIT License", license_text)
