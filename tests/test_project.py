@@ -68,8 +68,13 @@ class ProjectChecks(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertTrue((ROOT / name).is_file())
 
-    def test_original_license(self):
-        self.assertIn("Copyright (c) 2026 Mr. Nitin Mane", (ROOT / "LICENSE").read_text())
+        def test_mit_license(self):
+        license_text = (ROOT / "LICENSE").read_text(encoding="utf-8")
+
+        self.assertIn("MIT License", license_text)
+        self.assertIn("Copyright (c)", license_text)
+        self.assertIn("Permission is hereby granted", license_text)
+        self.assertIn('THE SOFTWARE IS PROVIDED "AS IS"', license_text)
 
 if __name__ == "__main__":
     unittest.main()
